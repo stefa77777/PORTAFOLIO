@@ -56,7 +56,6 @@ h1 .grad{background:linear-gradient(100deg,var(--pink),var(--amber) 55%,var(--cy
 .chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
 .chips span{font-size:.85rem;color:var(--mute);border:1px dashed var(--line);padding:4px 12px;border-radius:8px}
 
-/* AVATAR */
 .avatar-box{position:relative;display:grid;place-items:center}
 .ring{position:absolute;width:92%;aspect-ratio:1;border-radius:50%;border:2px dashed rgba(55,224,255,.45);animation:spin 40s linear infinite}
 .ring::after{content:"";position:absolute;top:8%;left:12%;width:16px;height:16px;border-radius:50%;background:var(--amber);box-shadow:0 0 20px var(--amber)}
@@ -69,7 +68,6 @@ h1 .grad{background:linear-gradient(100deg,var(--pink),var(--amber) 55%,var(--cy
 .float-tag{position:absolute;font:700 .95rem 'Bricolage Grotesque';background:var(--bg2);border:1px solid var(--line);padding:6px 14px;border-radius:12px;animation:float 4s ease-in-out infinite;box-shadow:0 10px 24px -10px #000}
 .t1{top:8%;left:0;color:var(--pink)}.t2{top:30%;right:-2%;color:var(--cyan);animation-delay:-1.5s}.t3{bottom:10%;left:2%;color:var(--amber);animation-delay:-3s}
 
-/* SECCIONES */
 .section{padding:90px 0}
 h2{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;letter-spacing:-.03em;margin-bottom:36px}
 h2::after{content:"";display:block;width:70px;height:6px;border-radius:9px;margin-top:12px;background:linear-gradient(90deg,var(--pink),var(--cyan))}
@@ -149,35 +147,24 @@ footer{text-align:center;padding:30px;color:var(--mute);border-top:1px solid var
     <div class="avatar-box">
       <div class="ring"></div>
       <span class="float-tag t1">&lt;Java/&gt;</span><span class="float-tag t2">{ API REST }</span><span class="float-tag t3">git push ✨</span>
-      <!-- Avatar ilustrado: cambia --skin, --hair y --hoodie en :root para parecerte más -->
       <svg id="avatar" viewBox="0 0 400 440" role="img" aria-label="Avatar ilustrado de Stefania con laptop">
         <defs><linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF4D8D"/><stop offset="1" stop-color="#37E0FF"/></linearGradient></defs>
-        <!-- cabello atrás -->
         <path d="M95 200c-10-110 40-150 105-150s115 40 105 150c-3 70 12 110 25 150H70c13-40 28-80 25-150z" fill="var(--hair)"/>
-        <!-- cuerpo -->
         <path d="M60 440c0-70 45-100 140-100s140 30 140 100z" fill="var(--hoodie)"/>
         <path d="M150 342c10 22 90 22 100 0" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="5" stroke-linecap="round"/>
         <rect x="120" y="372" width="160" height="14" rx="7" fill="#fff" fill-opacity=".18"/>
-        <!-- cuello y cara -->
         <rect x="175" y="285" width="50" height="60" rx="22" fill="var(--skin)"/>
         <ellipse cx="200" cy="215" rx="82" ry="95" fill="var(--skin)"/>
-        <!-- flequillo -->
         <path d="M118 200c4-75 40-98 85-98 52 0 82 38 80 100-20-30-45-52-80-52s-65 22-85 50z" fill="var(--hair)"/>
-        <!-- mejillas -->
         <circle cx="152" cy="245" r="14" fill="#FF4D8D" opacity=".28"/><circle cx="248" cy="245" r="14" fill="#FF4D8D" opacity=".28"/>
-        <!-- ojos -->
         <g><circle cx="162" cy="218" r="17" fill="#fff"/><circle class="pupil" cx="162" cy="218" r="8" fill="#1a0f12"/><circle cx="162" cy="218" r="17" class="lid" fill="var(--skin)"/></g>
         <g><circle cx="238" cy="218" r="17" fill="#fff"/><circle class="pupil" cx="238" cy="218" r="8" fill="#1a0f12"/><circle cx="238" cy="218" r="17" class="lid" fill="var(--skin)"/></g>
-        <!-- lentes -->
         <g fill="rgba(55,224,255,.12)" stroke="#FFC857" stroke-width="5"><rect x="130" y="196" width="64" height="50" rx="18"/><rect x="206" y="196" width="64" height="50" rx="18"/></g>
         <path d="M194 216h12" stroke="#FFC857" stroke-width="5"/>
-        <!-- cejas y sonrisa -->
         <path d="M142 184q20-12 40-2M218 182q20-10 40 2" stroke="var(--hair)" stroke-width="6" fill="none" stroke-linecap="round"/>
         <path d="M172 268q28 24 56 0" stroke="#7a2e2e" stroke-width="6" fill="none" stroke-linecap="round"/>
-        <!-- audífonos -->
         <path d="M112 215c-10-80 40-120 88-120s98 40 88 120" fill="none" stroke="#FFC857" stroke-width="8" stroke-linecap="round"/>
         <rect x="100" y="205" width="22" height="52" rx="11" fill="#FF4D8D"/><rect x="278" y="205" width="22" height="52" rx="11" fill="#FF4D8D"/>
-        <!-- laptop -->
         <rect x="105" y="330" width="190" height="110" rx="12" fill="#0e0820" stroke="#37E0FF" stroke-width="3"/>
         <rect x="116" y="341" width="168" height="88" rx="6" fill="url(#scr)" opacity=".9"/>
         <text x="200" y="397" text-anchor="middle" font-family="monospace" font-weight="700" font-size="30" fill="#150C2B">&lt;/&gt;</text>
@@ -193,25 +180,125 @@ footer{text-align:center;padding:30px;color:var(--mute);border-top:1px solid var
         <p>Me formé en el bootcamp <strong>Generation Colombia</strong> (Full-Stack Java), donde construí en equipo una tienda en línea y una plataforma para el cuidado de mascotas.</p>
       </div>
       <div class="stats">
-        <div class="stat"><b data-count="13">0</b><small>Repositorios en GitHub</small></div>
+        <div class="stat"><b data-count="18">0</b><small>Repositorios en GitHub</small></div>
         <div class="stat"><b data-count="2">0</b><small>Hackathons completados</small></div>
         <div class="stat"><b data-count="7">0</b><small>Proyectos destacados</small></div>
       </div>
     </div>
   </section>
 
-  <section id="habilidades" class="section reveal">
-    <h2>Habilidades</h2>
-    <div class="skill-groups">
-      <div class="skill-group"><h3>Frontend</h3><div class="skills"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React.js</span><span>Bootstrap</span><span>Diseño responsive</span></div></div>
-      <div class="skill-group"><h3>Backend</h3><div class="skills"><span>Java</span><span>Spring Boot</span><span>Python</span><span>Node.js</span><span>.NET</span><span>APIs REST</span></div></div>
-      <div class="skill-group"><h3>Bases de datos</h3><div class="skills"><span>SQL</span><span>Oracle</span><span>PostgreSQL</span><span>MySQL</span><span>Modelado Entidad-Relación</span></div></div>
-      <div class="skill-group"><h3>Ciberseguridad y operaciones</h3><div class="skills"><span>SOC</span><span>Análisis de logs</span><span>Integración de IA</span></div></div>
-      <div class="skill-group"><h3>Herramientas</h3><div class="skills"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Postman</span><span>IntelliJ IDEA</span><span>Claude Design</span><span>Figma</span></div></div>
-      <div class="skill-group"><h3>Metodologías</h3><div class="skills"><span>Clean Code</span><span>Scrum</span><span>Agile</span><span>Documentación técnica</span></div></div>
-      <div class="skill-group"><h3>Análisis y gestión</h3><div class="skills"><span>Levantamiento de requerimientos</span><span>Resolución de incidencias</span><span>Validación de datos</span></div></div>
+<section id="habilidades" class="section reveal">
+  <h2>Habilidades</h2>
+  <div class="skill-groups">
+
+    <div class="skill-group">
+      <h3>Frontend</h3>
+      <div class="skills">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+        <span>React.js</span>
+        <span>Angular</span>
+        <span>Bootstrap 5</span>
+        <span>Diseño responsive</span>
+      </div>
     </div>
-  </section>
+
+    <div class="skill-group">
+      <h3>Backend</h3>
+      <div class="skills">
+        <span>Java</span>
+        <span>Spring Boot</span>
+        <span>Python</span>
+        <span>Node.js</span>
+        <span>.NET</span>
+        <span>APIs REST</span>
+        <span>Integración de servicios</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h3>Bases de datos</h3>
+      <div class="skills">
+        <span>SQL</span>
+        <span>Oracle</span>
+        <span>PostgreSQL</span>
+        <span>MySQL</span>
+        <span>Modelado Entidad-Relación</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h3>Inteligencia Artificial</h3>
+      <div class="skills">
+        <span>Agentes de IA</span>
+        <span>Prompt Engineering</span>
+        <span>Automatización inteligente</span>
+        <span>Integración de IA</span>
+        <span>Herramientas de IA generativa</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h3>Cloud y Despliegues</h3>
+      <div class="skills">
+        <span>AWS</span>
+        <span>Azure</span>
+        <span>Cloudflare</span>
+        <span>Docker</span>
+        <span>Despliegue de aplicaciones</span>
+        <span>Servicios cloud</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h3>Ciberseguridad y operaciones</h3>
+      <div class="skills">
+        <span>Fundamentos SOC</span>
+        <span>Análisis de logs</span>
+        <span>Seguridad de aplicaciones</span>
+        <span>Monitoreo de sistemas</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h3>Herramientas</h3>
+      <div class="skills">
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>VS Code</span>
+        <span>IntelliJ IDEA</span>
+        <span>Postman</span>
+        <span>Figma</span>
+        <span>Claude</span>
+        <span>GitHub Copilot</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h3>Metodologías y calidad</h3>
+      <div class="skills">
+        <span>Clean Code</span>
+        <span>Scrum</span>
+        <span>Agile</span>
+        <span>JUnit 5</span>
+        <span>Pruebas unitarias</span>
+        <span>Documentación técnica</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h3>Análisis y gestión</h3>
+      <div class="skills">
+        <span>Levantamiento de requerimientos</span>
+        <span>Resolución de incidencias</span>
+        <span>Validación de datos</span>
+        <span>Análisis técnico</span>
+      </div>
+    </div>
+
+  </div>
+</section>
 
   <section id="proyectos" class="section reveal">
     <h2>Proyectos</h2>

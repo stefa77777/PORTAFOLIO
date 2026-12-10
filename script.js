@@ -7,7 +7,13 @@ $$('#menu a').forEach(a=>a.onclick=()=>$('#menu').classList.remove('open'));
 const projects=[
  {t:'Trendy Shop',d:'Tienda de moda en línea (e-commerce) creada en equipo durante el hackathon de Generation Colombia.',tags:['web','equipo'],stack:['HTML','CSS','JavaScript'],code:'https://github.com/argie-fullstack-java-generation-ch14/trendy-shop',demo:'https://argie-fullstack-java-generation-ch14.github.io/trendy-shop/'},
  {t:'Agenda telefónica',d:'Aplicación en Java para gestionar contactos, desarrollada en equipo en un hackathon.',tags:['java','equipo'],stack:['Java'],code:'https://github.com/Scardon14/hackaton2-agenda-telefonica'},
- {t:'Plataforma para mascotas',d:'Plataforma de cuidado de mascotas construida en equipo durante el bootcamp Full-Stack Java.',tags:['web','equipo','java'],stack:['Java','Spring Boot','SQL']}
+{
+  t: 'TechnoPet | E-commerce para mascotas',
+  d: 'Plataforma e-commerce full stack desarrollada en equipo durante Generation Colombia. Implementa catálogo dinámico, carrito de compras, autenticación JWT, gestión de productos y panel administrativo. Proyecto desplegado y disponible en producción.',
+  tags: ['fullstack', 'e-commerce', 'equipo', 'despliegue'],
+  stack: ['Java 21', 'Spring Boot 4', 'Spring Security', 'JWT', 'MySQL', 'JavaScript', 'HTML5', 'CSS3', 'Bootstrap 5']github: 'https://github.com/devdavco/TechnoPet',
+demo: 'https://technopet.cloudflare-bubbling537.workers.dev/'
+}
 ];
 const grid=$('#grid');
 grid.innerHTML=projects.map(p=>`<article class="card" data-tags="${p.tags.join(' ')}"><h3>${p.t}</h3><p>${p.d}</p>
